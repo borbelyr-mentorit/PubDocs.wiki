@@ -1,3 +1,3 @@
 ## valami
-## egyéb
+# egyéb
 This is the second page
