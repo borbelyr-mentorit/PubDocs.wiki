@@ -1,0 +1,1 @@
+A projekt menedzsment doksik
