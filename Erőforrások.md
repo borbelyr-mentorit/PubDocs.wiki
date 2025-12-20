@@ -1,1 +1,1 @@
-Welcome to the PubDocs wiki!
+A fejlesztéshez használt eszközök listája
